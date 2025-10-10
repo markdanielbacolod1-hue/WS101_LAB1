@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo App - CRUD Operations</title>
+    <link rel="stylesheet" href="todo.css">
+</head>
+<body>
+    <h1>Todo App</h1>
+    <form id="todoForm">
+        <input type="hidden" id="editId" value="">
+        <input type="text" id="todoInput" placeholder="Enter a new todo..." required>
+        <button type="submit" id="submitBtn">Add Todo</button>
+        <button type="button" id="cancelBtn" class="cancel-btn hidden">Cancel</button>
+    </form>
+    <div id="errorMsg" class="error hidden"></div>
+    <ul id="todoList"></ul>
+
+    <script src="todo.js"></script>
+</body>
+</html>
